@@ -1,0 +1,66 @@
+{
+  "name": "mp4-tx3g-muxer",
+  "version": "1.0.0",
+  "description": "Zero-dependency pure-JS ISO BMFF (MP4) tx3g / mov_text soft-subtitle track muxer and SRT/WebVTT/ASS/TTML bilingual cue toolkit for browsers and Node.js. No FFmpeg or WASM required.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./muxer": {
+      "types": "./types/index.d.ts",
+      "import": "./src/mp4-tx3g.js"
+    },
+    "./subtitles": {
+      "types": "./types/index.d.ts",
+      "import": "./src/subtitles.js"
+    }
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mp4",
+    "tx3g",
+    "mov_text",
+    "subtitles",
+    "soft-subtitles",
+    "closed-captions",
+    "muxer",
+    "iso-bmff",
+    "fmp4",
+    "faststart",
+    "srt",
+    "webvtt",
+    "vtt",
+    "ass",
+    "ttml",
+    "bilingual-subtitles",
+    "no-ffmpeg",
+    "browser",
+    "zero-dependency"
+  ],
+  "author": "OneTap Save <support@onetapsave.com> (https://onetapsave.com)",
+  "license": "MIT",
+  "homepage": "https://onetapsave.com/subtitle-converter-bilingual-merge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onetapsave/mp4-tx3g-muxer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onetapsave/mp4-tx3g-muxer/issues"
+  }
+}
