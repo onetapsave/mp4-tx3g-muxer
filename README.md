@@ -187,6 +187,18 @@ npm test
 
 ---
 
+## Related Guides & Local Tools (OneTap Save)
+
+`mp4-tx3g-muxer` powers the zero-upload subtitle engine inside [OneTap Save](https://onetapsave.com) (6-in-1 cross-platform media suite: Chrome/Edge/Firefox/Whale extensions, Windows/macOS/Linux Desktop App with built-in FFmpeg, and Android APK):
+
+- [Online Zero-Upload Subtitle Converter & Bilingual MP4 `tx3g` Muxer](https://onetapsave.com/subtitle-converter-bilingual-merge)
+- [Free Offline Video-to-Text & AI Summary with Ollama, LM Studio, or Claude Code (No API Key)](https://onetapsave.com/blog/local-ai-video-to-text-ollama-claude-code)
+- [Why Downloaded Videos Have No Sound (DASH Split Audio) & How to Fix It Locally](https://onetapsave.com/blog/fix-downloaded-video-no-sound-dash-split-audio)
+- [How to Download Only a Clip from a Long M3U8 Video (0.1s Lossless Trim)](https://onetapsave.com/blog/download-clip-from-long-m3u8-video-lossless-trim)
+- [Direct Browser-to-Cloud & NAS Auto-Backup (Google Drive, OneDrive, Synology WebDAV & S3/R2)](https://onetapsave.com/blog/save-web-videos-to-google-drive-onedrive-nas-webdav-s3)
+
+---
+
 ## Credits & License
 
 Extracted from the local-first subtitle engine powering [OneTap Save](https://onetapsave.com) and its free browser-side [Subtitle Converter & Bilingual Merge](https://onetapsave.com/subtitle-converter-bilingual-merge) tool.
